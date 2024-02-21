@@ -1,1 +1,6 @@
-Welcome to the otxserver wiki!
+# Welcome to the OTXServer by FeTads wiki
+
+## `Compiling:`
+[Compiling on Windows](https://github.com/mattyx14/otxserver/wiki/Compilling-on-Windows)
+
+[Compiling OTXSERVER on Ubuntu](https://github.com/FeTads/otxserver/wiki/Compiling-OTX2-on-Ubuntu)
